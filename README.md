@@ -1,39 +1,36 @@
-# Afrasiab Bari
-
-**Software Developer & Programmer**  
-**Afrasiab Labs** · Quetta, Pakistan
-
----
+![Afrasiab Bari — Afrasiab Labs](./assets/profile-banner.svg)
 
 ## About me
 
-I'm Afrasiab Bari, a software developer and programmer building desktop and web applications under the Afrasiab Labs brand. My interests include AI automation, data analytics, business intelligence, and designing useful digital experiences.
+I'm **Afrasiab Bari**, a software developer and programmer based in Quetta, Pakistan. I build desktop and Android projects under **Afrasiab Labs**.
 
-- Currently developing my software development skills.
-- Interested in AI automation and practical programming projects.
-- Experienced with Power BI, data analytics, web development, and UX design.
-- Education · FSc completed.
+I'm currently focused on software development and interested in AI automation, data analytics, business intelligence, and useful digital experiences.
+
+- **Education** · FSc completed
+- **Current focus** · Software development
+- **Interests** · AI automation, programming, analytics and UX design
 
 ## Skills
 
-**Programming**  
-Java · JavaScript · Python · C#
+| Area | Technologies |
+| --- | --- |
+| Programming | Java, JavaScript, Python, C# |
+| Web development | HTML, CSS, JavaScript |
+| Data & business intelligence | Power BI, data analytics |
+| Design | UX design |
+| Development tools | Git, GitHub, Android Studio, Visual Studio |
 
-**Web & design**  
-HTML · CSS · Web Development · UX Design
+## Featured projects
 
-**Data & business intelligence**  
-Power BI · Data Analytics · Business Intelligence
+### [AndoFlow](https://github.com/Afrasiabbari/AndoFlow)
 
-**Development tools**  
-Git · GitHub · Android Studio · Visual Studio
+An Android and Windows tool designed for transferring data between mobile devices.
 
-## Projects
+[Download the Android debug APK and Windows x64 MSI](https://github.com/Afrasiabbari/AndoFlow/releases/tag/initial-packages) · Pre-release
 
-| Project | Description | Platform |
-| --- | --- | --- |
-| [AndoFlow](https://github.com/Afrasiabbari/AndoFlow) | Data transfer tool developed under Afrasiab Labs. | Android · Windows |
-| [DATAVOX](https://github.com/Afrasiabbari/DATAVOX) | Windows desktop utility for copying files and folders. | Windows · WPF |
+### [DATAVOX](https://github.com/Afrasiabbari/DATAVOX)
+
+A Windows desktop file-copy utility built with C# and WPF.
 
 ## Contact
 
