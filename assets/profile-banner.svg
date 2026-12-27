@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+  <title id="title">Afrasiab Bari · Afrasiab Labs</title>
+  <desc id="desc">A monochrome developer portfolio banner.</desc>
+  <defs>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#292929" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="280" rx="18" fill="#101010"/>
+  <rect x="780" y="0" width="420" height="280" rx="18" fill="url(#grid)"/>
+  <path d="M40 238H1160" stroke="#454545"/>
+  <rect x="42" y="41" width="4" height="151" rx="2" fill="#fff"/>
+  <text x="66" y="68" fill="#bdbdbd" font-family="Arial,Helvetica,sans-serif" font-size="17" letter-spacing="4">AFRASIAB LABS</text>
+  <text x="62" y="132" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="62">Afrasiab Bari</text>
+  <text x="66" y="174" fill="#d5d5d5" font-family="Arial,Helvetica,sans-serif" font-size="25">Software Developer &amp; Programmer</text>
+  <text x="66" y="263" fill="#aaa" font-family="Arial,Helvetica,sans-serif" font-size="14" letter-spacing="2">QUETTA · PAKISTAN</text>
+  <g transform="translate(914 43)">
+    <rect width="192" height="170" rx="18" fill="#171717" stroke="#eee" stroke-width="2"/>
+    <path d="M27 125L64 43h11l38 82M42 94h55M116 43v82h49" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="square" stroke-linejoin="round"/>
+  </g>
+</svg>
