@@ -22,7 +22,7 @@ I'm currently focused on software development and interested in AI automation, d
 
 ## Featured projects
 
-### [AndoFlow](https://github.com/Afrasiabbari/AndoFlow)
+### [AndoFlow (End of Flow)](https://github.com/Afrasiabbari/AndoFlow)
 
 An Android and Windows tool designed for transferring data between mobile devices.
 
