@@ -34,6 +34,8 @@ A Windows desktop file-copy utility built with C# and WPF.
 
 ## Contact
 
+[Visit my portfolio](https://playful-jalebi-47076a.netlify.app)
+
 For professional inquiries, email [afrasiablabs@gmail.com](mailto:afrasiablabs@gmail.com).
 
 ---
